@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Obiageli 👋
 
-<!--
-**Obiageli-E/Obiageli-E** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Data Analyst with an interest in health data, data visualization, and using analytics to support community and social impact initiatives.
 
-Here are some ideas to get you started:
+Currently building hands-on experience through practical projects using SQL, Power BI, Excel, and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tools & Skills
+
+- 🐘 **PostgreSQL** — data cleaning, querying, joins, and exploratory analysis  
+- 📊 **Power BI** — dashboards, reporting, and data visualization  
+- 📝 **Excel** — data validation, formatting, and spreadsheet analysis  
+- 🐍 **Python** — beginner-level data analysis and visualization  
+- 🐙 **GitHub** — project documentation and version control  
+
+---
+
+## 📁 Featured Project
+
+### [Lifestyle & Health Analysis](https://github.com/Obiageli-E/data-analysis-portfolio)
+
+Exploring lifestyle and health-related data using PostgreSQL and Power BI to identify trends, patterns, and insights through data visualization and analysis.
+
+---
+
+## 🌍 Interests
+
+- Health data analytics  
+- Community and nonprofit-focused research  
+- Data storytelling and visualization  
+- Social impact initiatives  
+
+---
+
+## 📫 Let's Connect
+
+Open to collaboration, learning opportunities, and feedback.
