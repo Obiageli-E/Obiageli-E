@@ -1,4 +1,4 @@
-# Hi, I'm Obiageli 👋
+# Obiageli Iweanoge 
 
 Junior Data Analyst with an interest in health data, data visualization, and using analytics to support community and social impact initiatives.
 
@@ -21,6 +21,12 @@ Currently building hands-on experience through practical projects using SQL, Pow
 ### [Lifestyle & Health Analysis](https://github.com/Obiageli-E/data-analysis-portfolio)
 
 Exploring lifestyle and health-related data using PostgreSQL and Power BI to identify trends, patterns, and insights through data visualization and analysis.
+
+### [PMTCT Community-Level Analysis](https://github.com/Obiageli-E/pmtct-community-analysis)
+
+Analysing disparities in PMTCT service delivery across communities
+using PEPFAR MER data. Conducted as part of the WARPD fellowship.
+Includes Python visualisations and full project report.
 
 ---
 
